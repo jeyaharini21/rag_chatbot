@@ -1,0 +1,15 @@
+ 
+Machine Learning (ML) is a branch of artificial intelligence that enables computers to learn from data and make predictions or decisions without explicit programming.
+Data Input: Collecting high-quality and diverse data, such as text, images, or numerical values.
+Algorithms: Using mathematical methods to detect patterns and relationships in the data.
+Model Training: Adjusting the model’s internal parameters to minimize errors between predictions and actual outcomes.
+Feedback Loop: Comparing predictions with real results and refining the model iteratively.
+Experience and Iteration: Repeating training with more data to improve accuracy and generalization.
+
+Types of Machine Learning
+Machine learning is generally categorized into several types :
+Supervised Learning: Learns from labeled data to predict outcomes or classify new data (e.g., regression, classification).
+Unsupervised Learning: Finds hidden patterns or groupings in unlabeled data (e.g., clustering, dimensionality reduction).
+Reinforcement Learning: Learns through trial and error, receiving rewards or penalties to optimize decision-making.
+Generative AI: Creates new content, such as text, images, or music, by learning patterns from existing data.
+Self-Supervised and Semi-Supervised Learning: Emerging approaches that reduce the need for fully labeled datasets.

@@ -1,0 +1,19 @@
+ Python programming Introduction
+Python is a high-level, interpreted programming language known for its simplicity, readability, and versatility.
+Python was created by Guido van Rossum and first released in 1991 as a successor to the ABC programming language, with a focus on code readability and simplicity .Its syntax is clean and intuitive, often resembling plain English, which makes it ideal for beginners while remaining powerful for professional developers .Python uses indentation instead of curly brackets to define code blocks, emphasizing readability and reducing syntactic clutter 
+
+
+Key Features
+High-level and interpreted: Python code is executed line by line, allowing rapid prototyping and easy debugging 
+
+Dynamic typing and garbage collection: Variables do not require explicit type declarations, and memory management is automatic 
+
+Multiple programming paradigms: Supports procedural, object-oriented, and functional programming 
+
+Extensive standard library: Provides built-in modules for tasks like file I/O, networking, database access, and more 
+
+Cross-platform: Python programs run on Windows, macOS, Linux, and other platforms without modification 
+
+Open-source: Freely available and supported by a large community, which contributes to a rich ecosystem of third-party libraries
+
+
